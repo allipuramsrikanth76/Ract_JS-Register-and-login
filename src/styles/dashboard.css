@@ -1,0 +1,87 @@
+@reference "tailwindcss";
+
+/* Main Layout */
+
+.dashboard-container {
+  @apply flex h-screen bg-gray-100;
+}
+
+/* Sidebar */
+
+.sidebar {
+  @apply bg-[#111827] text-white flex flex-col justify-between transition-all duration-300 shadow-2xl;
+}
+
+.sidebar-open {
+  @apply w-72;
+}
+
+.sidebar-close {
+  @apply w-20;
+}
+
+/* Header */
+
+.sidebar-header {
+  @apply flex items-center justify-between p-5 border-b border-gray-700;
+}
+
+.logo-text {
+  @apply text-2xl font-bold text-blue-400;
+}
+
+.toggle-button {
+  @apply p-2 rounded-lg hover:bg-gray-700 transition;
+}
+
+/* Profile */
+
+.profile-section {
+  @apply flex flex-col items-center py-6 border-b border-gray-700;
+}
+
+.profile-image {
+  @apply w-20 h-20 rounded-full border-4 border-blue-500 object-cover;
+}
+
+.profile-name {
+  @apply mt-3 text-lg font-semibold;
+}
+
+.profile-role {
+  @apply text-gray-400 text-sm;
+}
+
+/* Menu */
+
+.sidebar-menu {
+  @apply mt-6 px-3 space-y-3;
+}
+
+.menu-item {
+  @apply flex items-center gap-4 p-4 rounded-xl hover:bg-gray-700 cursor-pointer transition duration-300;
+}
+
+.active-menu {
+  @apply bg-blue-600 shadow-lg;
+}
+
+/* Logout */
+
+.logout-section {
+  @apply p-4 border-t border-gray-700;
+}
+
+.logout-button {
+  @apply flex items-center justify-center gap-3 w-full bg-red-500 hover:bg-red-600 p-3 rounded-xl transition duration-300;
+}
+
+/* Main Content */
+
+.main-content {
+  @apply flex-1 p-8;
+}
+
+.dashboard-title {
+  @apply text-4xl font-bold;
+}
